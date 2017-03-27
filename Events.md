@@ -23,6 +23,10 @@ groupChanged | 0: New `Group` <br> 1: Old `Group`
 leaderChanged | 0: New Leader `Object` 1: Old Leader `Object`
 getConnectedUAVChanged | 0: New UAV `Object` 1: Old UAV `Object`
 currentVisionModeChanged |  0: New VisionMode 1: Old VisionMode
+InventoryOpened | Vanilla InventoryOpen Arguments
+Killed | Vanilla Killed Arguments
+Respawn | Vanilla Respawn Arguments 
+AnimStateChanged | Vanilla AnimStateChanged Arguments
 
 ## User Triggerable
 Name | Arguments | Parameter | Description | Extra
