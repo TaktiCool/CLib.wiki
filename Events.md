@@ -1,11 +1,9 @@
 # Events
-Name = Event name  
-Arguments = Arguments the function need 
 
 ## Engine/Script Triggered
-Name | Arguments | Description | Additional Informations
--- | -- | ---- | -
-missionStarted | None |  | code gets instanted executed when missionStarted allready run.
+Name | Arguments | Informations
+-- | -- | ----
+missionStarted | None | code gets instanted executed when missionStarted allready run.
 playerChanged | 0: New Player `Object` <br> 1: Old Player `Object` (if not exist objNull)
 playerInventoryChanged | None
 visibleMapChanged | Map Visible `Bool`
@@ -29,6 +27,8 @@ Respawn | Vanilla Respawn Arguments
 AnimStateChanged | Vanilla AnimStateChanged Arguments
 
 ## User Triggerable
-Name | Arguments | Description | Additional Informations
--- | -- | ---- | -
-hideObject | 0: `Object` that should get un/Hidden 1: `Bool` Status of Hidding |
+Name | Arguments | Description
+-- | -- | ---- 
+hideObject | 0: `Object` that should get un/Hidden <br> 1: `Bool` Status of Hidding | Event Should get Executed via serverEvent
+enableSimulation | 0: `Object` that should get not/Simulated <br> 1: `Bool` Status of Simulation | Event Should get Executed via serverEvent
+assignCurator | 0: Player `Object` <br> 1: Curator `Object` | Event Should get Executed via serverEvent
