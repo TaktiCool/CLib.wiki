@@ -3,9 +3,9 @@
 ## Engine/Script Triggered
 Name | Arguments | Informations
 -- | -- | ----
-missionStarted | None | code gets instanted executed when missionStarted allready run.
+missionStarted | None | Code gets executed immediately when missionStarted has already fired.
 entityCreated | New Object
-playerChanged | 0: New Player `Object` <br> 1: Old Player `Object` (if not exist objNull)
+playerChanged | 0: New Player `Object` <br> 1: Old Player `Object` (objNull if it doesn't exist)
 playerInventoryChanged | None
 visibleMapChanged | Map Visible `Bool`
 playerSideChanged | 0: New Player `Side` <br> 1: Old Player `Side`
@@ -26,26 +26,26 @@ InventoryOpened | Vanilla InventoryOpen Arguments
 Killed | Vanilla Killed Arguments
 Respawn | Vanilla Respawn Arguments 
 AnimStateChanged | Vanilla AnimStateChanged Arguments
-DrawMapGraphics | None | Require MapGraphics Module
+DrawMapGraphics | None | Require the `MapGraphics` Module
 
 ## User Triggerable
 Name | Arguments | Description
 -- | -- | ---- 
-hideObject | 0: `Object` that should get un/Hidden <br> 1: `Bool` Status of Hidding | Event Should get Executed via serverEvent
-enableSimulation | 0: `Object` that should get not/Simulated <br> 1: `Bool` Status of Simulation | Event Should get Executed via serverEvent
-assignCurator | 0: Player `Object` <br> 1: Curator `Object` | Event Should get Executed via serverEvent
-unassignCurator | Curator `Object` | Event Should get Executed via serverEvent
-addCuratorEditableObjects | 0: Curator `Object` <br> 1: `[objects, addCrew]` | Event Should get Executed via serverEvent
-fixFloating | `Object` for Fixfloating | Event Should get executed where the object is local
-playMove | 0: `Object` that play the Move <br> 1: Move to play as `String` |  Event Should get executed where the object is local
-playMoveNow | 0: `Object` that play the Move <br> 1: Move to play as `String` | Event Should get executed where the object is local
+hideObject | 0: `Object` that should get un/hidden <br> 1: `Bool` Status of hiding | Event should get executed as a serverEvent
+enableSimulation | 0: `Object` whose simulation should be toggled <br> 1: `Bool` Status of simulation | Event should get executed as a serverEvent
+assignCurator | 0: Player `Object` <br> 1: Curator `Object` | Event should get executed as a serverEvent
+unassignCurator | Curator `Object` | Event should get executed as a serverEvent
+addCuratorEditableObjects | 0: Curator `Object` <br> 1: `[objects, addCrew]` | Event should get executed as a serverEvent
+fixFloating | `Object` for Fixfloating | Event should get executed where the object is local
+playMove | 0: `Object` that plays the Move <br> 1: Move to play as `String` |  Event should get executed where the object is local
+playMoveNow | 0: `Object` that plays the Move <br> 1: Move to play as `String` | Event should get executed where the object is local
 switchMove | 0: `Object` that play the Move <br> 1: Move to play as `String`
-setVectorUp | 0: `Object` <br> 1: Vector | Event Should get executed where the object is local
-allowDamage | 0: `Object` <br> 1: Status as `Bool` | Event Should get executed where the object is local
-setFuel | 0: `Object` <br> 1: Value of Fuel as `Number` | Event Should get executed where the object is local
-removeMagazineTurret | 0: `Object` <br> 1: Args | Event Should get executed where the object is local
-addMagazineTurret | 0: `Object` <br> 1: Args | Event Should get executed where the object is local
-deleteGroup | `Group`| Event Should get executed where the group is local
-selectLeader | 0: `Group` <br> 1: New Leader `Object` | Event Should get executed where the group is local
+setVectorUp | 0: `Object` <br> 1: Vector | Event should get executed where the object is local
+allowDamage | 0: `Object` <br> 1: Status as `Bool` | Event should get executed where the object is local
+setFuel | 0: `Object` <br> 1: Value of Fuel as `Number` | Event should get executed where the object is local
+removeMagazineTurret | 0: `Object` <br> 1: Args | Event should get executed where the object is local
+addMagazineTurret | 0: `Object` <br> 1: Args | Event should get executed where the object is local
+deleteGroup | `Group`| Event should get executed where the object is local
+selectLeader | 0: `Group` <br> 1: New Leader `Object` | Event should get executed where the group is local
 setMimic | 0: Unit `Object` <br> 1: Mimic as `String`
-setVehicleVarName | 0: `Object` 1: Vehicle Name as `String`
+setVehicleVarName | 0: `Object` 1: Vehicle name as `String`
