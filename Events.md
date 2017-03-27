@@ -26,6 +26,7 @@ InventoryOpened | Vanilla InventoryOpen Arguments
 Killed | Vanilla Killed Arguments
 Respawn | Vanilla Respawn Arguments 
 AnimStateChanged | Vanilla AnimStateChanged Arguments
+DrawMapGraphics | None | Require MapGraphics Module
 
 ## User Triggerable
 Name | Arguments | Description
