@@ -3,17 +3,17 @@ Name = Event name
 Arguments = Arguments the function need 
 
 ## Engine/Script Triggered
-Name | Arguments | Locality | Description | Additional Informations
--- | -- | ---- | - | -
-missionStarted | None | local to client |  | code gets instanted executed when missionStarted allready run.
-playerChanged | 0: New Player `Object` <br> 1: Old Player `Object` (if not exist objNull) | local to client
-playerInventoryChanged | None | local to client
-visibleMapChanged | Map Visible `Bool` | local to client
-playerSideChanged | 0: New Player `Side` <br> 1: Old Player `Side` | local to client
-cursorTargetChanged | cursorTarget `Object` | local to client
-cursorObjectChanged | cursorObject `Object` | local to client
-groupUnitsChanged | Array of Units in current players Group `Array<Objects>` | local to client
-playerJoined | Joined Player `Object` | global
+Name | Arguments | Description | Additional Informations
+-- | -- | ---- | -
+missionStarted | None |  | code gets instanted executed when missionStarted allready run.
+playerChanged | 0: New Player `Object` <br> 1: Old Player `Object` (if not exist objNull)
+playerInventoryChanged | None
+visibleMapChanged | Map Visible `Bool`
+playerSideChanged | 0: New Player `Side` <br> 1: Old Player `Side`
+cursorTargetChanged | cursorTarget `Object`
+cursorObjectChanged | cursorObject `Object`
+groupUnitsChanged | Array of Units in current players Group `Array<Objects>`
+playerJoined | Joined Player `Object`
 currentThrowableChanged | 0: New currentThrowable <br> 1: Old currentThrowable
 currentWeaponChanged | 0: New currentWeapon <br> 1: Old currentWeapon
 vehicleChanged | 0: New Vehicle <br> 1: Old Vehicle
@@ -31,4 +31,4 @@ AnimStateChanged | Vanilla AnimStateChanged Arguments
 ## User Triggerable
 Name | Arguments | Parameter | Description | Extra
 -------| --------- | -------- | ----------- | -----
-
+hideObject | 
